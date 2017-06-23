@@ -1,6 +1,6 @@
 ### Executar->CMD
 * Navegar até diretório que se deseja criar o projeto
-* Exemplo: cd C
+Exemplo: cd C
 	   cd Projetos
 	   cd Angular
 
