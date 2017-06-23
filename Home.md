@@ -1,12 +1,12 @@
-# NodeJS
+### NodeJS
 	* https://nodejs.org/en/
 	* node -v
 	* npm -v
 
-# TypeScript
+### TypeScript
 	* npm install -g typescript
 	* tsc -v
 
-# Angular(CLI)
+### Angular(CLI)
 	* npm install -g @angular/cli
 	* ng -v
